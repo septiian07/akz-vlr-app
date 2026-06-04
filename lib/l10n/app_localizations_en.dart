@@ -57,6 +57,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get regionHeaderDesc => 'Select your region.';
 
   @override
+  String get regionLabel => 'Region:';
+
+  @override
   String get regionBtnSync => 'Syncing...';
 
   @override

@@ -194,6 +194,12 @@ abstract class AppLocalizations {
   /// **'Select your region.'**
   String get regionHeaderDesc;
 
+  /// No description provided for @regionLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Region:'**
+  String get regionLabel;
+
   /// No description provided for @regionBtnSync.
   ///
   /// In en, this message translates to:

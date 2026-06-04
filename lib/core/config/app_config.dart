@@ -31,6 +31,8 @@ class AppConfig {
   static const String oauthUrl =
       'https://auth.riotgames.com/authorize?redirect_uri=https%3A%2F%2Fplayvalorant.com%2Fopt_in&client_id=play-valorant-web-prod&response_type=token%20id_token&nonce=1&scope=account%20openid';
   static const String oauthRedirectUri = 'https://playvalorant.com/opt_in';
+  static const String authenticateUrlPrefix =
+      'https://authenticate.riotgames.com/login';
 
   /// Donation and Social Urls
   static const String donationUrl = 'https://linktr.ee/septianyoga';

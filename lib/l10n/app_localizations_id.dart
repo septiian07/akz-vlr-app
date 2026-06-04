@@ -57,6 +57,9 @@ class AppLocalizationsId extends AppLocalizations {
   String get regionHeaderDesc => 'Pilih wilayah Anda.';
 
   @override
+  String get regionLabel => 'Wilayah:';
+
+  @override
   String get regionBtnSync => 'Sinkronisasi...';
 
   @override

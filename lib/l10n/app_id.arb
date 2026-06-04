@@ -16,6 +16,7 @@
   "regionHeaderTitle": "Jaringan",
   "regionHeaderSubtitle": "Pilih Wilayah",
   "regionHeaderDesc": "Pilih wilayah Anda.",
+  "regionLabel": "Wilayah:",
   "regionBtnSync": "Sinkronisasi...",
   "regionBtnConfirm": "Konfirmasi",
   "loginSuccessSnack": "Sukses",
